@@ -11,15 +11,6 @@ Open to opportunities in Europe, including relocation.
 
 I build backend-focused web applications: REST APIs, relational databases and Angular front ends. At ACS I work on a production ERP system for gas stations and retail, using Spring Boot, Angular and PostgreSQL. Before that I did infrastructure and automation work with Python, PowerShell and Shell Script.
 
-## Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [UniLink](https://github.com/cauang/Projeto-UniLink) | Platform connecting university students: dental students request help with procedures and peers volunteer to assist. | React, Node.js, Express, PostgreSQL, JWT |
-| [Veet](https://github.com/cauang/Veet) | Turn-based RPG where a veterinary resident diagnoses patients through non-violent "battles". Includes a full game design document. | Godot 4, GDScript |
-| [EcoHabits](https://github.com/cauang/EcoHabits) | Web application built while studying functional programming. | Elixir, Phoenix |
-| [Proj-arquitetura-de-sistemas](https://github.com/cauang/Proj-arquitetura-de-sistemas) | Software architecture coursework applying design principles. | Java |
-
 ## Tech stack
 
 **Backend:** Java, Spring Boot, Node.js, Python, Elixir
