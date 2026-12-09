@@ -1,3 +1,6 @@
+<p>
+  <img src="./assets/samurai-banner.jpg" width="100%" alt="Monochrome Japanese Sumi-e Samurai Banner" />
+</p>
 <div>
 
 <a href="https://git.io/typing-svg">
@@ -8,10 +11,6 @@
 </a>
 
 </div>
-
-<p>
-  <img src="./assets/samurai-banner.jpg" width="100%" alt="Monochrome Japanese Sumi-e Samurai Banner" />
-</p>
 
 I build backend-focused web applications, REST APIs, relational databases, and Angular front ends. At ACS I work on a production ERP system using Java (Spring Boot), Angular, TypeScript, PostgreSQL, and Jasper Reports. Before moving into software development, I worked with IT support, infrastructure, and automation using Python, PowerShell, and Shell Script.
 
