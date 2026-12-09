@@ -12,10 +12,6 @@
 
 </div>
 
-<p align="right">
-  <sub><strong>English</strong> · <a href="README.pt-BR.md">Português (BR)</a></sub>
-</p>
-
 I build backend-focused web applications, REST APIs, relational databases, and Angular front ends. At ACS I work on a production ERP system using Java (Spring Boot), Angular, TypeScript, PostgreSQL, and Jasper Reports. Before moving into software development, I worked with IT support, infrastructure, and automation using Python, PowerShell, and Shell Script.
 
 ## Tech stack
@@ -35,3 +31,7 @@ I build backend-focused web applications, REST APIs, relational databases, and A
 
 - [LinkedIn](https://www.linkedin.com/in/cauang/)
 - Email: cauangomes.b@gmail.com
+
+<p align="right">
+  <sub><strong>English</strong> · <a href="README.pt-BR.md">Português (BR)</a></sub>
+</p>
