@@ -10,10 +10,8 @@
 </div>
 
 <p>
-  <img src="./assets/samurai-dev.svg" width="100%" alt="Monochrome Japanese Samurai with animated katana and minimal developer terminal" />
+  <img src="./assets/samurai-banner.jpg" width="100%" alt="Monochrome Japanese Sumi-e Samurai Banner" />
 </p>
-
-**Full-stack developer (Java/Spring Boot, Angular, Python) · Software Developer at ACS · Based in Fortaleza, Brazil**
 
 I build backend-focused web applications, REST APIs, relational databases, and Angular front ends. At ACS I work on a production ERP system using Java (Spring Boot), Angular, TypeScript, PostgreSQL, and Jasper Reports. Before moving into software development, I worked with IT support, infrastructure, and automation using Python, PowerShell, and Shell Script.
 
