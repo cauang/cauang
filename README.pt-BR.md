@@ -12,7 +12,9 @@
 
 </div>
 
-<sub>[English](README.md) · **Português (BR)**</sub>
+<p align="right">
+  <sub><a href="README.md">English</a> · <strong>Português (BR)</strong></sub>
+</p>
 
 Desenvolvo aplicações web com foco em back-end, APIs REST, bancos de dados relacionais e front-end com Angular. Na ACS atuo em um sistema ERP em produção usando Java (Spring Boot), Angular, TypeScript, PostgreSQL e Jasper Reports. Antes de migrar para desenvolvimento de software, trabalhei com suporte de TI, infraestrutura e automação com Python, PowerShell e Shell Script.
 
