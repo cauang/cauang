@@ -1,5 +1,8 @@
 <p>
-  <img src="./assets/samurai-banner.jpg" width="100%" alt="Monochrome Japanese Sumi-e Samurai Banner" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/samurai-banner.jpg" />
+    <img src="./assets/samurai-banner.webp" width="100%" alt="Sumi-e samurai standing still while the moon turns and leaves drift in the wind" />
+  </picture>
 </p>
 <div>
 
