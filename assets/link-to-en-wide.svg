@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 34" width="212" height="34" role="img" aria-label="english" font-family="monospace" font-size="14">
+<style>text{font:400 14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}.b{fill:#e6edf3}.s{fill:#b7bec6}.n{fill:#e6edf3;font-size:20px;font-weight:600}.t{fill:#9198a1}.q{fill:#7d8590}.i{animation:i .22s ease-out backwards}.k{animation:i .01s linear backwards}.x{transform-origin:0 0;animation:x .6s cubic-bezier(.4,0,.1,1) backwards}.y{animation:y .6s cubic-bezier(.4,0,.1,1) backwards}.c{opacity:0;animation:c linear backwards}.r{animation:r 1.5s 5.3s infinite}.f{animation:f 3.15s}.g{animation:g 3.15s}@keyframes i{from{opacity:0}}@keyframes x{from{transform:scaleX(0)}}@keyframes y{from{transform:scaleY(0)}}@keyframes c{from,to{opacity:1}}@keyframes r{0%,54%{opacity:1}55%,99%{opacity:0}}@keyframes f{from,to{fill:#b7bec6}}@keyframes g{from,to{fill:#7d8590}}</style>
+<rect width="212" height="34" fill="#0d1117"/>
+<text class="b" x="125.2" y="22" textLength="58.8" lengthAdjust="spacing">english</text>
+<path d="M125.2 26.5h58.8" stroke="#7d8590"/>
+</svg>

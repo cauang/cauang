@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the animated terminal of the profile README to assets/terminal-*.svg.
+"""Writes the animated terminal of the profile README and its links to assets/.
 
     python3 scripts/render_terminal.py
 """
@@ -232,6 +232,40 @@ def build(lang, shape):
         + "\n".join(rules + d.parts) + "\n</svg>\n")
 
 
+def link(name, about, width, pad, end=False):
+    """A clickable cell under the terminal, set like one of its projects."""
+    d = Drawing(width)
+    x, y = (width - pad if end else pad), 22
+    d.text(x, y, name, "b", end=end)
+    x0 = x - len(name) * ADV if end else x
+    d.parts.append(f'<path d="M{n(x0)} {y + 4.5}h{n(len(name) * ADV)}" stroke="{QUIET}"/>')
+    if about:
+        d.text(x, y + ROW + 2, about, "t", end=end)
+    h = 60 if about else 34
+    label = f"{name}: {about}" if about else name
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {h}" width="{width}" '
+        f'height="{h}" role="img" aria-label="{escape(label)}" font-family="monospace" font-size="{SIZE}">\n'
+        f'<style>{css()}</style>\n<rect width="{width}" height="{h}" fill="{BG}"/>\n'
+        + "\n".join(d.parts) + "\n</svg>\n")
+
+
+# The two cells share a row in the README at 40% and 60% of its width.
+LINKS = {
+    "link-linkedin-wide": ("linkedin", "in/cauang", 338, 28),
+    "link-linkedin-narrow": ("linkedin", "in/cauang", 152, 16),
+    "link-email-en-wide": ("email", "cauangomes.b@gmail.com", 508, 26),
+    "link-email-en-narrow": ("email", "cauangomes.b@gmail.com", 228, 16),
+    "link-email-pt-wide": ("e-mail", "cauangomes.b@gmail.com", 508, 26),
+    "link-email-pt-narrow": ("e-mail", "cauangomes.b@gmail.com", 228, 16),
+    # Language switch: 25% of the width, right-aligned.
+    "link-to-pt-wide": ("português", "", 212, 28, True),
+    "link-to-pt-narrow": ("português", "", 95, 16, True),
+    "link-to-en-wide": ("english", "", 212, 28, True),
+    "link-to-en-narrow": ("english", "", 95, 16, True),
+}
+
+
 def main():
     for lang in COPY:
         for shape in LAYOUT:
@@ -241,6 +275,11 @@ def main():
             assert size < 20_000, f"{name}: {size} bytes"
             (OUT / f"terminal-{name}.svg").write_text(svg, encoding="utf-8")
             print(f"terminal-{name}.svg  {size} bytes")
+    for name, cell in LINKS.items():
+        svg = link(*cell)
+        ElementTree.fromstring(svg)
+        (OUT / f"{name}.svg").write_text(svg, encoding="utf-8")
+        print(f"{name}.svg  {len(svg.encode())} bytes")
 
 
 if __name__ == "__main__":

@@ -11,8 +11,6 @@
   </picture>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/cauang/) &nbsp; [E-mail](mailto:cauangomes.b@gmail.com)
+<p><a href="https://www.linkedin.com/in/cauang/"><picture><source media="(max-width: 600px)" srcset="./assets/link-linkedin-narrow.svg" /><img src="./assets/link-linkedin-wide.svg" width="40%" align="top" alt="LinkedIn: in/cauang" /></picture></a><a href="mailto:cauangomes.b@gmail.com"><picture><source media="(max-width: 600px)" srcset="./assets/link-email-pt-narrow.svg" /><img src="./assets/link-email-pt-wide.svg" width="60%" align="top" alt="E-mail: cauangomes.b@gmail.com" /></picture></a></p>
 
-<p align="right">
-  <sub><a href="README.md">English</a> · <strong>Português (BR)</strong></sub>
-</p>
+<p align="right"><a href="README.md"><picture><source media="(max-width: 600px)" srcset="./assets/link-to-en-narrow.svg" /><img src="./assets/link-to-en-wide.svg" width="25%" align="top" alt="Read in English" /></picture></a></p>

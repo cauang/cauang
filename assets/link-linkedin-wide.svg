@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 338 60" width="338" height="60" role="img" aria-label="linkedin: in/cauang" font-family="monospace" font-size="14">
+<style>text{font:400 14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}.b{fill:#e6edf3}.s{fill:#b7bec6}.n{fill:#e6edf3;font-size:20px;font-weight:600}.t{fill:#9198a1}.q{fill:#7d8590}.i{animation:i .22s ease-out backwards}.k{animation:i .01s linear backwards}.x{transform-origin:0 0;animation:x .6s cubic-bezier(.4,0,.1,1) backwards}.y{animation:y .6s cubic-bezier(.4,0,.1,1) backwards}.c{opacity:0;animation:c linear backwards}.r{animation:r 1.5s 5.3s infinite}.f{animation:f 3.15s}.g{animation:g 3.15s}@keyframes i{from{opacity:0}}@keyframes x{from{transform:scaleX(0)}}@keyframes y{from{transform:scaleY(0)}}@keyframes c{from,to{opacity:1}}@keyframes r{0%,54%{opacity:1}55%,99%{opacity:0}}@keyframes f{from,to{fill:#b7bec6}}@keyframes g{from,to{fill:#7d8590}}</style>
+<rect width="338" height="60" fill="#0d1117"/>
+<text class="b" x="28" y="22" textLength="67.2" lengthAdjust="spacing">linkedin</text>
+<path d="M28 26.5h67.2" stroke="#7d8590"/>
+<text class="t" x="28" y="44" textLength="75.6" lengthAdjust="spacing">in/cauang</text>
+</svg>
