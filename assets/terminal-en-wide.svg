@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 430" width="846" height="430" role="img" aria-labelledby="t d" xml:lang="en" fill="#9198a1" font-family="monospace" font-size="14">
+<title id="t">Cauan Gomes, software engineer</title>
+<desc id="d">Cauan Gomes. Software Engineer. Full stack at ACS Automação. Fortaleza, Brazil. at work: Java, Spring Boot, Angular, TypeScript, PostgreSQL, Jasper Reports. own projects: Python, FastAPI, Elixir, Phoenix, React, Node.js, Docker. minilang-compiler: small language with its own compiler, bytecode and VM. hybrid-rag-api: answers questions about documents and cites sources. ml-from-scratch-api: models in plain NumPy, checked against scikit-learn. project-unilink: connects dentistry students with volunteers (team project). EcoHabits: tracks sustainable habits (team project).</desc>
+<style>text{font:400 14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}.b{fill:#e6edf3}.s{fill:#b7bec6}.n{fill:#e6edf3;font-size:20px;font-weight:600}.t{fill:#9198a1}.q{fill:#7d8590}.i{animation:i .22s ease-out backwards}.k{animation:i .01s linear backwards}.x{transform-origin:0 0;animation:x .6s cubic-bezier(.4,0,.1,1) backwards}.y{animation:y .6s cubic-bezier(.4,0,.1,1) backwards}.c{opacity:0;animation:c linear backwards}.r{animation:r 1.5s 5.3s infinite}.f{animation:f 3.15s}.g{animation:g 3.15s}@keyframes i{from{opacity:0}}@keyframes x{from{transform:scaleX(0)}}@keyframes y{from{transform:scaleY(0)}}@keyframes c{from,to{opacity:1}}@keyframes r{0%,54%{opacity:1}55%,99%{opacity:0}}@keyframes f{from,to{fill:#b7bec6}}@keyframes g{from,to{fill:#7d8590}}@keyframes m9{from{transform:none}to{transform:translateX(75.6px)}}@keyframes m12{from{transform:none}to{transform:translateX(100.8px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="846" height="430" fill="#0d1117"/>
+<path class="x" d="M0 392.5H846" stroke="#30363d"/>
+<path class="y" style="transform-origin:0 392.5px;animation-delay:.15s" d="M336.5 392.5V28" stroke="#30363d"/>
+<g class="k" style="animation-delay:0.5s">
+<text class="q" x="28" y="40" textLength="8.4" lengthAdjust="spacing">$</text>
+<text class="t" x="44.8" y="40" textLength="75.6" lengthAdjust="spacing">cat about</text>
+<g class="c" opacity="0" style="animation-duration:1.4s"><g style="animation:m9 0.58s 0.7s steps(9) both"><rect x="44.3" y="25" width="77.1" height="20" fill="#0d1117"/><rect x="44.8" y="27.5" width="8" height="16" fill="#9198a1"/></g></g></g>
+<text class="s i" x="28" y="68" textLength="92.4" lengthAdjust="spacing" style="animation-delay:1.5s">Cauan Gomes</text>
+<text class="n i" x="28" y="97" textLength="204" lengthAdjust="spacing" style="animation-delay:1.58s">Software Engineer</text>
+<text class="t i" x="28" y="123" textLength="226.8" lengthAdjust="spacing" style="animation-delay:1.66s">Full stack at ACS Automação</text>
+<g class="k" style="animation-delay:2s">
+<text class="q" x="28" y="168" textLength="8.4" lengthAdjust="spacing">$</text>
+<text class="t" x="44.8" y="168" textLength="75.6" lengthAdjust="spacing">cat stack</text>
+<g class="c" opacity="0" style="animation-duration:2.91s"><g style="animation:m9 0.58s 2.2s steps(9) both"><rect x="44.3" y="153" width="77.1" height="20" fill="#0d1117"/><rect x="44.8" y="155.5" width="8" height="16" fill="#9198a1"/></g></g></g>
+<text class="q i" x="28" y="196" textLength="58.8" lengthAdjust="spacing" style="animation-delay:3s">at work</text>
+<text class="s i" x="28" y="216" textLength="33.6" lengthAdjust="spacing" style="animation-delay:3.09s">Java</text>
+<text class="s i" x="28" y="236" textLength="92.4" lengthAdjust="spacing" style="animation-delay:3.18s">Spring Boot</text>
+<text class="s i" x="28" y="256" textLength="58.8" lengthAdjust="spacing" style="animation-delay:3.27s">Angular</text>
+<text class="s i" x="28" y="276" textLength="84" lengthAdjust="spacing" style="animation-delay:3.36s">TypeScript</text>
+<text class="s i" x="28" y="296" textLength="84" lengthAdjust="spacing" style="animation-delay:3.45s">PostgreSQL</text>
+<text class="s i" x="28" y="316" textLength="117.6" lengthAdjust="spacing" style="animation-delay:3.54s">Jasper Reports</text>
+<text class="q i" x="170.8" y="196" textLength="100.8" lengthAdjust="spacing" style="animation-delay:3s">own projects</text>
+<text class="s i" x="170.8" y="216" textLength="50.4" lengthAdjust="spacing" style="animation-delay:3.09s">Python</text>
+<text class="s i" x="170.8" y="236" textLength="58.8" lengthAdjust="spacing" style="animation-delay:3.18s">FastAPI</text>
+<text class="s i" x="170.8" y="256" textLength="50.4" lengthAdjust="spacing" style="animation-delay:3.27s">Elixir</text>
+<text class="s i" x="170.8" y="276" textLength="58.8" lengthAdjust="spacing" style="animation-delay:3.36s">Phoenix</text>
+<text class="s i" x="170.8" y="296" textLength="42" lengthAdjust="spacing" style="animation-delay:3.45s">React</text>
+<text class="s i" x="170.8" y="316" textLength="58.8" lengthAdjust="spacing" style="animation-delay:3.54s">Node.js</text>
+<text class="s i" x="170.8" y="336" textLength="50.4" lengthAdjust="spacing" style="animation-delay:3.63s">Docker</text>
+<g class="k" style="animation-delay:3.15s">
+<text class="q" x="364" y="40" textLength="8.4" lengthAdjust="spacing">$</text>
+<text class="t" x="380.8" y="40" textLength="100.8" lengthAdjust="spacing">cat projects</text>
+<g class="c" opacity="0" style="animation-duration:4.25s"><g style="animation:m12 0.78s 3.35s steps(12) both"><rect x="380.3" y="25" width="102.3" height="20" fill="#0d1117"/><rect x="380.8" y="27.5" width="8" height="16" fill="#9198a1"/></g></g></g>
+<text class="b i" x="364" y="68" textLength="142.8" lengthAdjust="spacing" style="animation-delay:4.3s">minilang-compiler</text>
+<text class="t i" x="364" y="88" textLength="445.2" lengthAdjust="spacing" style="animation-delay:4.3s">small language with its own compiler, bytecode and VM</text>
+<text class="b i" x="364" y="128" textLength="117.6" lengthAdjust="spacing" style="animation-delay:4.46s">hybrid-rag-api</text>
+<text class="t i" x="364" y="148" textLength="428.4" lengthAdjust="spacing" style="animation-delay:4.46s">answers questions about documents and cites sources</text>
+<text class="b i" x="364" y="188" textLength="159.6" lengthAdjust="spacing" style="animation-delay:4.62s">ml-from-scratch-api</text>
+<text class="t i" x="364" y="208" textLength="428.4" lengthAdjust="spacing" style="animation-delay:4.62s">models in plain NumPy, checked against scikit-learn</text>
+<text class="b i" x="364" y="248" textLength="126" lengthAdjust="spacing" style="animation-delay:4.78s">project-unilink</text>
+<text class="q i" x="717.2" y="248" textLength="100.8" lengthAdjust="spacing" style="animation-delay:4.78s">team project</text>
+<text class="t i" x="364" y="268" textLength="361.2" lengthAdjust="spacing" style="animation-delay:4.78s">connects dentistry students with volunteers</text>
+<text class="b i" x="364" y="308" textLength="75.6" lengthAdjust="spacing" style="animation-delay:4.94s">EcoHabits</text>
+<text class="q i" x="717.2" y="308" textLength="100.8" lengthAdjust="spacing" style="animation-delay:4.94s">team project</text>
+<text class="t i" x="364" y="328" textLength="210" lengthAdjust="spacing" style="animation-delay:4.94s">tracks sustainable habits</text>
+<g class="k" style="animation-delay:5.3s">
+<text class="q" x="364" y="368" textLength="8.4" lengthAdjust="spacing">$</text>
+<rect class="r" x="380.8" y="355.5" width="8" height="16" fill="#9198a1"/></g>
+<text class="q f" x="28" y="416" textLength="42" lengthAdjust="spacing">about</text>
+<text class="s g" x="364" y="416" textLength="67.2" lengthAdjust="spacing">projects</text>
+<text class="q" x="675.2" y="416" textLength="142.8" lengthAdjust="spacing">Fortaleza, Brazil</text>
+</svg>
